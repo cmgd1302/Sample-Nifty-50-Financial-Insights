@@ -1,0 +1,1 @@
+# Sample-Nifty-50-Financial-Insights
